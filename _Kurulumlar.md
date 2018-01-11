@@ -1,0 +1,1 @@
+Bu bölümde gerekli yazılımların kurulumlarına dair bilgiler bulacaksınız.
