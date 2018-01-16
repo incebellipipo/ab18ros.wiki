@@ -3,9 +3,9 @@
 ROS kurulumunu tamamladıktan sonra yapmamız gereken şey bir adet workspace oluşturmak.Workspace'ler yardımı ile aynı bilgisayar üzerinde farklı projeler ile çalışabiliyor her bir workspace'in altına farklı farklı bir çok package kurabiliyoruz.
 
 Şimdi bir workspace oluşturmak için:
-1)Öncelikle istediğimiz bir workspace ismi (örnekte **catkin_ws** kullanılmış) ile dizin oluşturmalı.
-2)Sonra o dizine gitmeli.
-3)Daha sonra **catkin_make** komutunu çalıştırmalıyız.
+1. Öncelikle istediğimiz bir workspace ismi (örnekte **catkin_ws** kullanılmış) ile dizin oluşturmalı.
+1. Sonra o dizine gitmeli.
+1. Daha sonra **catkin_make** komutunu çalıştırmalıyız.
 
     $ mkdir -p ~/catkin_ws/src
     $ cd ~/catkin_ws/
