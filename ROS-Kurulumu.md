@@ -3,7 +3,8 @@ ROS kurulumunu dilerseniz [bu wiki sayfasından](http://wiki.ros.org/kinetic/Ins
 ## Hazır Betik İle
 
     $ cd
-    $ curl https://raw.githubusercontent.com/incebellipipo/ros-install-script/master/ros_install.sh | bash -s catkin_ws kinetic
+    $ wget https://raw.githubusercontent.com/incebellipipo/ros-install-script/master/ros_install.sh && ./ros_install.sh catkin_ws kinetic
+
 
 Yukarıda yazılmış olan betik bloğunu terminalinizde çalıştırdıktan sonra yükleme başlayacaktır. Size ROS'un hangi paketini kurmak istediğinizi sorduğu zaman (1) yanıtını verin. Bu `ros-kinetic-desktop-full` paketinin yüklemeyi seçtiğinizi belirticektir. Ortalama bir internet bağlantısı ve ortalama bir dizüstü bilgisayar ile işlem yaklaşık 1 saat sürmektedir. Yarıda kesilmiş yükleme sonrasında betiği tekrar çalıştırmanızda bir sorun olmayacaktır.
 
