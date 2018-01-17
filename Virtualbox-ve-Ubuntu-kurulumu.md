@@ -1,6 +1,6 @@
 ## Virtualbox kurulumu
 
-Virtualbox kurulumu için öncelikle [bu sayfadan](https://www.virtualbox.org/wiki/Downloads) kullandığınız işletim sistemine göre Virtualbox kurulun dosyasını indirin ve kurun.
+Virtualbox kurulumu için öncelikle [bu sayfadan](https://www.virtualbox.org/wiki/Downloads) kullandığınız işletim sistemine göre Virtualbox kurulum dosyasını indirin ve kurun.
 
 ![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/1.png)
 
