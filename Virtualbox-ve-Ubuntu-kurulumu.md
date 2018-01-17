@@ -1,6 +1,6 @@
 ## Virtualbox kurulumu
 
-Virtualbox kurulumu için öncelikle [bu sayfadan](https://www.virtualbox.org/wiki/Downloads) kullandığınız işletim sistemine göre Virtualbox Host dosyasını indirin ve kurun.
+Virtualbox kurulumu için öncelikle [bu sayfadan](https://www.virtualbox.org/wiki/Downloads) kullandığınız işletim sistemine göre Virtualbox kurulun dosyasını indirin ve kurun.
 
 ![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/1.png)
 
@@ -94,7 +94,7 @@ Son olarak kullanıcı adımızı ve parolamızı giriyoruz ve artık Ubuntu'muz
 
 ![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/26.png)
 
-Bu noktadan sonra ROS kurulumuna geçebiliriz.
+Bu noktadan sonra **ROS** kurulumuna geçebiliriz.
 
 
 
