@@ -22,7 +22,7 @@ Burada yeni bir sanal disk oluşturmak isteyip istemediğimizi soruyor.**Create 
 
 ![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/6.png)
 
-Daha sonra bize bu diskin boyutunu dinamik olarak mı yoksa dtatik olarak mı ayarlayım diye soruyor.Dinamik olması her zaman daha avantajlı bu yüzden dinamik seçeneğini seçip devam ediyoruz.
+Daha sonra bize bu diskin boyutunu dinamik olarak mı yoksa statik olarak mı ayarlayım diye soruyor.Dinamik olması her zaman daha avantajlı bu yüzden dinamik seçeneğini seçip devam ediyoruz.
 
 ![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/7.png)
 
