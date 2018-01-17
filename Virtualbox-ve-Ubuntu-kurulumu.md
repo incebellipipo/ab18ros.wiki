@@ -38,4 +38,10 @@ Virtualbox'ta solda ki listeye artık yeni oluşturduğumuz sistemin belirttiği
 
 Sonra storage menüsüne gelerek IDE ile makineye bir adet dvd sürücü bağlıyoruz.Bize istersek hemen şimdi dvd sürücüye bir disk takabileceğimizi söylüyor bizde **choose disk** diyor ve Ubuntu **.iso** dosyamızı seçiyoruz.Ardından ayarlar menüsünü kapatıp ana menüye dönüyor ve yukarıdan **start** butonuna tıklıyoruz.Ve açılışta Ubuntu'nun yükleme ekranı bizi karşılıyor.
 
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/11.png)
+
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/12.png)
+
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/13.png)
+
 ## Ubuntu Kurulumu
