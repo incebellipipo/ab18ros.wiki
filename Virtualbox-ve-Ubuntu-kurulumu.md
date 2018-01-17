@@ -80,7 +80,21 @@ Ve kurulum başlıyor...
 
 ![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/22.png)
 
+Kurulum tamamlandıktan sonra ise bizi bir yeniden başlatın uyarısı karşılıyor.
 
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/23.png)
+
+Yeniden başlatıyoruz ve bizden bu seferde kurulum ortamını sistemden ayırmamız gerektiğini söylüyor.Bu noktada sağ üstteki çarpı tuşu ile makineyi kapatıp makine ayarlarından direk dvd sürücüyü kaldırabilirsiniz ancak buna gerek yok sadece **ENTER** tuşuna basın ve sistem yeniden başlasın.
+
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/24.png)
+
+Son olarak kullanıcı adımızı ve parolamızı giriyoruz ve artık Ubuntu'muz hazır.
+
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/25.png)
+
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/26.png)
+
+Bu noktadan sonra ROS kurulumuna geçebiliriz.
 
 
 
