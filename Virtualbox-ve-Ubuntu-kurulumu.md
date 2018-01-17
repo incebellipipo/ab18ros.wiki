@@ -4,7 +4,7 @@ Virtualbox kurulumu için öncelikle [bu sayfadan](https://www.virtualbox.org/wi
 
 ![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/1.png)
 
-Yükleme işleminden sonra Virtualbox'u açın.Aşağıda ki gibi bir menü ile karşılaşacaksınız.Tabiki daha önce makine yüklemediğiniz için soldaki liste sizde boş görünüyor olmalı.
+Yükleme işleminden sonra Virtualbox'u açın.Aşağıda ki gibi bir menü ile karşılaşacaksınız.Tabiki daha önce makina yüklemediğiniz için solda ki liste sizde boş görünüyor olmalı.
 
 ![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/2.png)
 
