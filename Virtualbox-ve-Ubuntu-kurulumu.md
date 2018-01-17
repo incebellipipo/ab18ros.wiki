@@ -44,4 +44,43 @@ Sonra storage menüsüne gelerek IDE ile makineye bir adet dvd sürücü bağlı
 
 ![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/13.png)
 
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/14.png)
+
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/15.png)
+
+Şimdi Ubuntu kurulumuna geçebiliriz.
+
 ## Ubuntu Kurulumu
+
+Önce istediğimiz dili seçelim ardındansa **Install Ubuntu** diyelim.
+
+Daha sonra bize kurulum esnasında güncellemeleri indireyim mi ve üçüncü parti yazılımları kurayım mı diye iki soru yöneltiyor.Eğer internet bağlantınız varsa iki seçeneğide işaretlemeniz tavsiye edilir ama bu işlemleri kurulumdan sonra da yapabilirsiniz.İnternet bağlantı ayarlarını ise sağ üstteki butondan ayarlayabilirsiniz.
+
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/16.png)
+
+Daha sonra disk bölümleme ekranı karşımıza çıkıyor ama zaten sanal kurulumda bölümlemenin bir mantığı olmadığı için **Erase disk and install Ubuntu** ile direk devam ediyoruz.Ardından çıkan mini bir disk bölümleme uyarı penceresinide geçiyoruz.
+
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/17.png)
+
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/18.png)
+
+Ardından saat ayarlaması için nerede bulunduğumuzu soruyor **Istanbul**'u seçiyoruz ve devam ediyoruz.
+
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/19.png)
+
+Sırada klavye düzen ayarları var sadece **Turkish** olanı seçiyoruz bu standart **Q** klavye anlamına geliyor.
+
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/20.png)
+
+Son olarak ismimizi ,bilgisayarın ismini ve kullanıcı adımız ile parolamızı giriyoruz.
+
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/21.png)
+
+Ve kurulum başlıyor...
+
+![](https://github.com/incebellipipo/ab18ros/blob/master/wiki_ss/Virtualbox-Ubuntu/22.png)
+
+
+
+
+
